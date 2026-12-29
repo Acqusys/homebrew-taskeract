@@ -1,6 +1,6 @@
 cask "taskeract" do
-  version "3.0.0"
-  sha256 "1cb415e8ae760bdcbfe143096984d44e7bc920a1de076a895f17206694f5c3ca"
+  version "3.1.0"
+  sha256 "2bd2290b0f8111f53366091ccdc88d5cc079ef5170fa66b26fed9370b5d2148f"
 
   url "https://f001.backblazeb2.com/file/taskeract-pub/releases/v#{version}/Taskeract_#{version}_aarch64.dmg"
   name "Taskeract"
